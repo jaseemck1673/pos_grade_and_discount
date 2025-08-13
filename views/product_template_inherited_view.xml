@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="product_template_inherited_form" model="ir.ui.view">
+        <field name="name">product.template.inherited.form</field>
+        <field name="model">product.product</field>
+        <field name="inherit_id" ref="product.product_normal_form_view"/>
+        <field name="arch" type="xml">
+            <page name="pos" position="inside">
+                <group>
+                    <field name="product_grade" string="Grade" style="width:40%"/>
+                </group>
+            </page>
+        </field>
+    </record>
+</odoo>

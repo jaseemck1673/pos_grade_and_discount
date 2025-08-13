@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates id="template" xml:space="preserve">
+    <t t-name="pos_grade.ControlButtons" t-inherit="point_of_sale.ControlButtons" t-inherit-mode="extension">
+        <xpath expr="//button[hasclass('more-btn')]" position="before">
+             <button class="btn btn btn-light btn-lg flex-shrink-0 bg-info bg-opacity-25 disc-btn" t-on-click="() => this.onClickPopup()">
+                 <i class="fa fa-money me-1" role="img" aria-label="Custom Discount" title="Custom Discount"/>Discount
+             </button>
+        </xpath>
+    </t>
+</templates>
